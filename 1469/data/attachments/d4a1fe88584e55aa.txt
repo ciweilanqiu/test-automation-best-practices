@@ -1,0 +1,1 @@
+[NETWORK ERROR] handle initial fetch with empty data: POST https://vercel.live/login/validate?hostname=test-automation-best-practices-mdtg3amu4-jpourdanis-projects.vercel.app&deploymentId=dpl_8CTVVzK6QTpuq16BpcEHbpwVBj5k - net::ERR_ABORTED
